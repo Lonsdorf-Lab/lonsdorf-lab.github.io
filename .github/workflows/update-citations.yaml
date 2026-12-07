@@ -74,6 +74,7 @@ jobs:
         with:
           files: |
             _data/citations.yaml
+            _data/project_publications.yaml
 
       - name: Commit updated citations to branch
         if: |

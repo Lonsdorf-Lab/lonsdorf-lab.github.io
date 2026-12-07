@@ -1,0 +1,27 @@
+{% if include.citations.size > 0 %}
+  <h2>Publications</h2>
+
+  {% assign publications_by_year = include.citations
+    | group_by_exp: "c", "c.date | date: '%Y'"
+    | sort: "name"
+    | reverse
+  %}
+
+  {% for year in publications_by_year %}
+    {% if year.name != "" %}
+      <h3>{{ year.name }}</h3>
+    {% endif %}
+
+    {% assign year_items = year.items | sort: "date" | reverse %}
+    {% for publication in year_items %}
+      {% include citation.html
+        title=publication.title
+        authors=publication.authors
+        publisher=publication.publisher
+        date=publication.date
+        link=publication.link
+        style="member"
+      %}
+    {% endfor %}
+  {% endfor %}
+{% endif %}
