@@ -17,3 +17,4 @@ _custom_scripts/update_sources_runner.R
 _data/Update_sources_yaml.bat
 BIKI-files
 _former-interns-assistants/*
+_planned-updates/*

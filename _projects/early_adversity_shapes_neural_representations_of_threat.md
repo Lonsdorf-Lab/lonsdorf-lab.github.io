@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Early Adversity Shapes Neural Representations of Threat
+title: Early Adversity Shapes Neural Representations of Threat (Child2)
 group: on-going
 project_level: sub
 parent_project: "GRK 2753: Emotional Leanring and Memory"

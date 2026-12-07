@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Associations between childhood maltreatment and responding to signals of threat and safety in a fear conditioning paradigm
+title: Associations between childhood maltreatment and responding to signals of threat and safety in a fear conditioning paradigm (Child)
 group: on-going
 project_level: sub
 parent_project: "GRK 2753: Emotional Leanring and Memory"
