@@ -63,11 +63,12 @@ external_contributors:
 tags:
     - project
     - meta research
+ 
+publications:
+- "10.31222/osf.io/4yzeh_v2"
+- "10.31234/osf.io/28cqr_v1"
+- "10.31234/osf.io/unx7w"
+
 ---
 
 The behavioral, social and cognitive sciences currently face an intense debate on the replicability of empirical findings. During the past years, the importance of methodological robustness as well as the abundance of measurement, processing and analytical heterogeneity has been highlighted and discussed - also in the field of fear conditioning research. Yet, a formal and comprehensive investigation on ‘replicability’ is lacking. The overarching aim of the FEAR-REP project is to systematically investigate ‘replicability’ from a meta-scientific perspective by using the field of fear conditioning research as a case example. The FEAR-REP project will systematically gauge insights into measurement challenges (reliability, convergent validity, risk for false positives, WP 1) for direct replication and generalizability through re-analyses across a large number of studies representing a diverse set of sample and procedural specifications. Furthermore, by employing the association between ‘negative emotionality’ and fear learning as a case example, the variation in effect sizes at different sample sizes will be systematically investigated (WP2). This will inform future sample size and power calculations by providing us with robust cross-study estimates. Finally, generalizability and robustness in light of data processing and analytical heterogeneity (in absence of formal theories) will be investigated though multiverse/specification curve analyses which is expected to advance cumulative science on the association between ‘negative emotionality’ and ‘fear learning’ and provide insights into the robustness of this association against procedural and analytical heterogeneity that will help to evaluate methodological “closeness” of replication and generalization attempts.
-
-Associated Publications:
-- [Multi-Curious: A Multi-Disciplinary Guide To Multiverse Analysis](https://doi.org/10.31222/osf.io/4yzeh_v2)
-- [Fear Conditioning Research Through the Lens of Meta - Analyses: Systematic Umbrella Review and Future Vision](https://doi.org/10.31234/osf.io/28cqr_v1)
-- [Associations between anxiety-related traits and fear acquisition and extinction - an item-based content and meta-analysis [Stage 1 Registered Report]](https://doi.org/10.31234/osf.io/unx7w)

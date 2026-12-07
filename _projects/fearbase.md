@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Fearbase
+title: "Fearbase: A Dynamically Growing Fear Conditioning Database"
 group: on-going
 project_level: parent
 image: images/projects/fearbase_square.jpg
