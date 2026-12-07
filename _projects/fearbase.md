@@ -1,6 +1,6 @@
 ---
 layout: project
-title: fearbase
+title: Fearbase
 group: on-going
 project_level: parent
 image: images/projects/fearbase_square.jpg
