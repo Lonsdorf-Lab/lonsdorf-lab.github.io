@@ -1,5 +1,5 @@
 ---
-title: "Welcome Julia - again & on the fast-track!
+title: "Welcome Julia - again & on the fast-track!"
 image: images/members/senfft.png
 author: tina_lonsdorf
 last_modified_at: ""
