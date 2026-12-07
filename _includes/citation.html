@@ -48,6 +48,9 @@
       
             {% assign matched_member = nil %}
             {% assign author_clean = author | strip | remove: "." %}
+            {% if include.highlight_lab_authors %}
+              {% assign author_clean = author_clean | downcase | remove: "," | strip %}
+            {% endif %}
       
             {% for member in site.members %}
       
@@ -55,6 +58,9 @@
       
               {% for alias in possible_names %}
                 {% assign alias_clean = alias | strip | remove: "." %}
+                {% if include.highlight_lab_authors %}
+                  {% assign alias_clean = alias_clean | downcase | remove: "," | strip %}
+                {% endif %}
                 {% if alias_clean == author_clean %}
                   {% assign matched_member = member %}
                   {% break %}
@@ -81,13 +87,19 @@
                 {% endcapture %}
                 
               {% else %}
-                
-                {% capture author_output %}
+
+                {% capture author_output -%}
+                  {%- if include.highlight_lab_authors -%}
+                    <span class="lab-author">
+                  {%- endif -%}
                   {% include profile_link.html
                      url=matched_member.url
                      text=author
                   %}
-                {% endcapture %}
+                  {%- if include.highlight_lab_authors -%}
+                    </span>
+                  {%- endif -%}
+                {%- endcapture %}
                   
               {% endif %}
                   
