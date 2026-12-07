@@ -78,6 +78,53 @@
   publisher: eLife
   date: '2019-12-16'
   link: https://doi.org/gj6d76
+10.1038/s41598-020-76683-1:
+  title: Revisiting potential associations between brain morphology, fear acquisition
+    and extinction through new data and a literature review
+  authors:
+  - Mana R. Ehlers
+  - Janne Nold
+  - Manuel Kuhn
+  - "Maren Klingelh\xF6fer-Jens"
+  - Tina B. Lonsdorf
+  publisher: Scientific Reports
+  date: '2020-11-16'
+  link: https://doi.org/g84qrr
+10.7554/elife.78717:
+  title: Robust group- but limited individual-level (longitudinal) reliability and
+    insights into cross-phases response prediction of conditioned fear
+  authors:
+  - "Maren Klingelh\xF6fer-Jens"
+  - Mana R Ehlers
+  - Manuel Kuhn
+  - Vincent Keyaniyan
+  - Tina B Lonsdorf
+  publisher: eLife
+  date: '2022-09-13'
+  link: https://doi.org/g36c9v
+10.1111/psyp.14130:
+  title: "A data multiverse analysis investigating non\u2010model based\n        \
+    \            <scp>SCR</scp>\n                    quantification approaches"
+  authors:
+  - Rachel Sjouwerman
+  - Sabrina Illius
+  - Manuel Kuhn
+  - Tina B. Lonsdorf
+  publisher: Psychophysiology
+  date: '2022-07-02'
+  link: https://doi.org/g84qrb
+10.1111/psyp.14058:
+  title: "Navigating the manyverse of skin conductance response quantification approaches\
+    \ \u2013 A direct comparison of\n                    <scp>trough\u2010to\u2010\
+    peak</scp>\n                    , baseline correction, and model\u2010based approaches\
+    \ in Ledalab and\n                    <scp>PsPM</scp>"
+  authors:
+  - Manuel Kuhn
+  - Anna M. V. Gerlicher
+  - Tina B. Lonsdorf
+  publisher: Psychophysiology
+  date: '2022-04-02'
+  link: https://doi.org/g6mhdm
 10.31234/osf.io/ebawx_v2:
   title: 'The Fearbase: a dynamically growing database and collaborative consortium
     for experimental work on human fear conditioning research'
@@ -94,3 +141,60 @@
   publisher: PsyArXiv
   date: '2026-06-25'
   link: https://doi.org/hb9kcf
+10.31222/osf.io/4yzeh_v2:
+  title: 'Multi-curious: A Multi-Disciplinary Guide to Multiverse Analysis'
+  authors:
+  - Cassie Short
+  - Nate Breznau
+  - Maria Bruntsch
+  - Micha Burkhardt
+  - Niko Busch
+  - Elena Cesnaite
+  - Maximilian Frank
+  - "Carsten Gie\xDFing"
+  - "Daniel Kr\xE4hmer"
+  - Daniel Kristanto
+  - Tina B Lonsdorf
+  - Claudia Neuendorf
+  - Hung Hoang Viet Nguyen
+  - Manuel Rausch
+  - Xenia Schmalz
+  - Andreas Schneck
+  - Cem Tabakci
+  - Andrea Hildebrandt
+  publisher: Center for Open Science
+  date: '2025-12-02'
+  link: https://doi.org/hcwbgw
+10.31234/osf.io/28cqr_v1:
+  title: 'Fear Conditioning Research Through the Lens of Meta-Analyses: A Systematic
+    Methodological Review'
+  authors:
+  - Maria Bruntsch
+  - Mana R Ehlers
+  - Annalena Witte
+  - Fritz Becker
+  - Samuel Emerson Cooper
+  - Tina B Lonsdorf
+  publisher: Center for Open Science
+  date: '2026-03-10'
+  link: https://doi.org/hbsgg8
+10.31234/osf.io/unx7w:
+  title: Associations between anxiety-related traits and fear acquisition and extinction
+    - an item-based content and meta-analysis [Stage 1 Registered Report]
+  authors:
+  - Maria Bruntsch
+  - Samuel Emerson Cooper
+  - Rany Abend
+  - Marian Boor
+  - Anastasia Chalkia
+  - Mana R Ehlers
+  - Artur Czeszumski
+  - David Charles Johnson
+  - "Maren Klingelh\xF6fer-Jens"
+  - Jayne Morriss
+  - Erik Malte Mueller
+  - Ondrej Zika
+  - Tina B Lonsdorf
+  publisher: Center for Open Science
+  date: '2024-04-26'
+  link: https://doi.org/hcwbgx
