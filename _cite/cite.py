@@ -6,6 +6,7 @@ import traceback
 from importlib import import_module
 from pathlib import Path
 from dotenv import load_dotenv
+from project_publications import resolve_project_publications
 from util import *
 import re
 import string
@@ -490,6 +491,10 @@ log("Saving updated citations")
 # save new citations ----
 try:
     save_data(output_file, citations)
+    project_publications_file = Path("_data/project_publications.yaml")
+    project_publications = resolve_project_publications(citations, warnings)
+    if project_publications or project_publications_file.exists():
+        save_data(project_publications_file, project_publications)
 except Exception as e:
     log(e, level="ERROR")
     errors.append(e)

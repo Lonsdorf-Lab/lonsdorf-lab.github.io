@@ -115,36 +115,7 @@ PUBLICATIONS ASSOCIATED WITH MEMBER
 
 {% endfor %}
 
-{% if matched_citations.size > 0 %}
-
-  <h2>Publications</h2>
-
-  {% assign publications_by_year = matched_citations
-    | group_by_exp: "c", "c.date | date: '%Y'"
-    | sort: "name"
-    | reverse
-  %}
-
-  {% for year in publications_by_year %}
-    <h3>{{ year.name }}</h3>
-
-    {% assign year_items = year.items | sort: "date" | reverse %}
-
-    {% for citation in year_items %}
-      {% include citation.html
-        title=citation.title
-        authors=citation.authors
-        publisher=citation.publisher
-        date=citation.date
-        link=citation.link
-        style="member"
-      %}
-
-    {% endfor %}
-
-  {% endfor %}
-
-{% endif %}
+{% include publications.html citations=matched_citations %}
 
 
   {% comment %}

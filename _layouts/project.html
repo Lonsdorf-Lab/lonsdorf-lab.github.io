@@ -135,4 +135,19 @@ FUNDERS (Structured Block)
 
 
 
+{% assign project_citations = "" | split: "" %}
+{% assign shown_dois = "" | split: "" %}
+{% for value in page.publications %}
+  {% assign doi = value | strip | downcase %}
+  {% assign publication = site.data.project_publications[doi] %}
+  {% if publication %}
+    {% unless shown_dois contains doi %}
+      {% assign project_citations = project_citations | push: publication %}
+      {% assign shown_dois = shown_dois | push: doi %}
+    {% endunless %}
+  {% endif %}
+{% endfor %}
+
+{% include publications.html citations=project_citations %}
+
 </article>
