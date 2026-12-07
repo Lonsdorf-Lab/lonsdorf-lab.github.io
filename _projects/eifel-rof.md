@@ -30,11 +30,11 @@ external_contributors:
     url: null
 
 publications:
-- "https://doi.org/10.1016/j.neubiorev.2017.02.026"
-- "https://doi.org/10.1016/j.neubiorev.2017.07.007"
-- "https://doi.org/10.1111/psyp.13307"
-- "https://doi.org/10.1016/j.biopsych.2019.02.011"
-- "https://doi.org/10.7554/elife.52465"
+- "10.1016/j.neubiorev.2017.02.026"
+- "10.1016/j.neubiorev.2017.07.007"
+- "10.1111/psyp.13307"
+- "10.1016/j.biopsych.2019.02.011"
+- "10.7554/elife.52465"
 
 tags:
   - project
